@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:50:03.2951604Z",
+  "updatedAt": "2026-12-01T04:55:03.6849169Z",
   "donations": [
     {
       "dateReceived": "46213",
@@ -1989,9 +1989,22 @@
       "beneficiarySchools": "HAUTEA INTEGRATED SCHOOL",
       "numberOfBeneficiaries": "40",
       "status": "Confirmed"
+    },
+    {
+      "dateReceived": "46342",
+      "stakeholderName": "Private Individual",
+      "donationType": "Cash",
+      "description": "For Foods, transportation expenses and other supplies, tablet accessories",
+      "cashAmount": "240397",
+      "inKindValue": "n,a",
+      "totalValue": "#VALUE!",
+      "programProject": "n/a",
+      "beneficiarySchools": "HAUTEA IS",
+      "numberOfBeneficiaries": "150",
+      "status": "Confirmed"
     }
   ],
-  "stakeholderCount": 138,
+  "stakeholderCount": 139,
   "stakeholders": [],
   "projects": []
 }
