@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:25:04.2867831Z",
+  "updatedAt": "2026-12-02T11:30:04.9152522Z",
   "donations": [
     {
       "dateReceived": "46213",
@@ -1996,8 +1996,8 @@
       "donationType": "Cash",
       "description": "For Foods, transportation expenses and other supplies, tablet accessories",
       "cashAmount": "240397",
-      "inKindValue": "n,a",
-      "totalValue": "#VALUE!",
+      "inKindValue": "0",
+      "totalValue": "240397",
       "programProject": "n/a",
       "beneficiarySchools": "HAUTEA IS",
       "numberOfBeneficiaries": "150",
