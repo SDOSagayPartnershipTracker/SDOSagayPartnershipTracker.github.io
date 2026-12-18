@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:05:01.6896260Z",
+  "updatedAt": "2026-12-18T06:10:01.3783417Z",
   "donations": [
     {
       "dateReceived": "46213",
@@ -2028,9 +2028,22 @@
       "beneficiarySchools": "Old Sagay E/S",
       "numberOfBeneficiaries": "530",
       "status": "Confirmed"
+    },
+    {
+      "dateReceived": "46358",
+      "stakeholderName": "Yisay Fondation",
+      "donationType": "Food",
+      "description": "Soya rice",
+      "cashAmount": "0",
+      "inKindValue": "113400",
+      "totalValue": "113400",
+      "programProject": "Feeding program",
+      "beneficiarySchools": "Old Sagay Elem. School",
+      "numberOfBeneficiaries": "300",
+      "status": "Confirmed"
     }
   ],
-  "stakeholderCount": 141,
+  "stakeholderCount": 142,
   "stakeholders": [],
   "projects": []
 }
