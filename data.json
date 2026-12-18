@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:00:01.4889136Z",
+  "updatedAt": "2026-12-18T06:05:01.6896260Z",
   "donations": [
     {
       "dateReceived": "46213",
@@ -2015,9 +2015,22 @@
       "beneficiarySchools": "Old Sagay Elem. Svhool",
       "numberOfBeneficiaries": "N/A",
       "status": "Confirmed"
+    },
+    {
+      "dateReceived": "46338",
+      "stakeholderName": "LGU City local funds",
+      "donationType": "Other",
+      "description": "PSA livebirth",
+      "cashAmount": "0",
+      "inKindValue": "132500",
+      "totalValue": "132500",
+      "programProject": "Batang Sagaynon Kampeon Program",
+      "beneficiarySchools": "Old Sagay E/S",
+      "numberOfBeneficiaries": "530",
+      "status": "Confirmed"
     }
   ],
-  "stakeholderCount": 140,
+  "stakeholderCount": 141,
   "stakeholders": [],
   "projects": []
 }
