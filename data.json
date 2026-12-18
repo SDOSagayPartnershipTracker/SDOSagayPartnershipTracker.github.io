@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:55:02.8072305Z",
+  "updatedAt": "2026-12-18T06:00:01.4889136Z",
   "donations": [
     {
       "dateReceived": "46213",
@@ -2002,9 +2002,22 @@
       "beneficiarySchools": "HAUTEA IS",
       "numberOfBeneficiaries": "150",
       "status": "Confirmed"
+    },
+    {
+      "dateReceived": "46340",
+      "stakeholderName": "LGU City SEF",
+      "donationType": "Infrastructure Materials",
+      "description": "Hollowblocks, Cement, etc.",
+      "cashAmount": "N/A",
+      "inKindValue": "500000",
+      "totalValue": "#VALUE!",
+      "programProject": "School Stage",
+      "beneficiarySchools": "Old Sagay Elem. Svhool",
+      "numberOfBeneficiaries": "N/A",
+      "status": "Confirmed"
     }
   ],
-  "stakeholderCount": 139,
+  "stakeholderCount": 140,
   "stakeholders": [],
   "projects": []
 }
