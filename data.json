@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:55:02.0169569Z",
+  "updatedAt": "2026-12-28T13:00:02.0371334Z",
   "donations": [
     {
       "dateReceived": "46213",
@@ -2041,9 +2041,22 @@
       "beneficiarySchools": "Old Sagay Elem. School",
       "numberOfBeneficiaries": "300",
       "status": "Confirmed"
+    },
+    {
+      "dateReceived": "46371",
+      "stakeholderName": "VOLUNTEER PARENTS",
+      "donationType": "Other",
+      "description": "VOLUNTEER CLEAN UP OF SCHOOL PREMISES",
+      "cashAmount": "0",
+      "inKindValue": "0",
+      "totalValue": "0",
+      "programProject": "SCHOOL CLEAN UP",
+      "beneficiarySchools": "MATABAS ELEMENTARY SCHOOL",
+      "numberOfBeneficiaries": "79",
+      "status": "Confirmed"
     }
   ],
-  "stakeholderCount": 142,
+  "stakeholderCount": 143,
   "stakeholders": [],
   "projects": []
 }
