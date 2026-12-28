@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:50:02.1163548Z",
+  "updatedAt": "2026-12-28T09:55:01.2686654Z",
   "donations": [
     {
       "dateReceived": "46213",
@@ -2010,7 +2010,7 @@
       "description": "Hollowblocks, Cement, etc.",
       "cashAmount": "N/A",
       "inKindValue": "500000",
-      "totalValue": "#VALUE!",
+      "totalValue": "0",
       "programProject": "School Stage",
       "beneficiarySchools": "Old Sagay Elem. Svhool",
       "numberOfBeneficiaries": "N/A",
